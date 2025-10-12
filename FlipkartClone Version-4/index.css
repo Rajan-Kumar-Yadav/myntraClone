@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 67px;
+
+  background-color: #ffffff;
+  padding: 12px 28px;
+
+  border-bottom: 1px solid rgb(226, 225, 225);
+}
+.logo_container {
+  margin-right: 36px;
+}
+.logo_image {
+}
+.search_bar {
+  width: 600px;
+  display: flex;
+  margin-right: 20px;
+}
+.search_icon {
+  padding: 8px 8px 8px 12px;
+  height: 40px;
+  background-color: #f0f5ff;
+  font-weight: 100;
+  border-radius: 5px 0 0 5px;
+}
+.search_input {
+  height: 40px;
+  min-width: 250px;
+  width: 80%;
+  font-size: 17px;
+  background-color: #f0f5ff;
+  border-radius: 0 5px 5px 0;
+  flex-grow: 1;
+  border: none;
+}
+.person {
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  padding: 8px;
+  font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+  font-weight: 200;
+}
+.person a {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+  text-decoration: none;
+  text-align: center;
+}
+.person_icon {
+  margin-right: 8px;
+  width: 24px;
+  height: 24px;
+}
+.person_name {
+}
+.arrow {
+  margin-left: 8px;
+}
+.cart {
+  display: flex;
+  align-items: center;
+  padding: 0px 24px;
+  font-size: 12px;
+}
+.icon-a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+.cart_icon {
+  margin-right: 8px;
+}
+.cart_a {
+  color: #000;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+.seller {
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+.seller_a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+}
+
+.seller_icon {
+  margin-right: 8px;
+}
+.seller_name {
+  color: #000;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+}
+.notification {
+  display: flex;
+  align-items: center;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  padding: 8px;
+}
+.notification a {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000;
+  text-decoration: none;
+  text-align: center;
+}
+.more_link {
+  width: 24px;
+  height: 24px;
+}
+/* Main section */
+
+.items_types {
+  position: relative;
+  display: flex;
+  min-height: 126px;
+  justify-content: center;
+  z-index: 10000;
+  background: #fff;
+  color: #111112;
+
+  margin: 8px 16px 0px 16px;
+  border: 1px solid rgb(248, 247, 247);
+}
+.items_types a {
+  padding-left: 24px;
+  min-width: 90px;
+  padding: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  box-sizing: content-box;
+  color: #333;
+}
+.item_name {
+  font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+  font-size: 14px;
+
+  text-align: center;
+}
+.moblie {
+  margin-left: 35px;
+}
+.scoty {
+  margin-left: 5px;
+}
+
+/* Banner Conatainer */
+.banner_container {
+  height: 250px;
+  margin: 10px 16px 0px 16px;
+}
+.banner_container a {
+}
+.banner_image {
+  width: 100%;
+  margin: auto;
+}
+.banner_button {
+  position: absolute;
+  height: 80px;
+  width: 30px;
+  margin-top: 70px;
+  background-color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+}
+.banner_right_button {
+  position: absolute;
+  right: 16px;
+  height: 80px;
+  width: 30px;
+  margin-top: 70px;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+
+/* Best deals on smarthphones */
+.outer_deals {
+  display: flex;
+}
+.deals_container {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 325px;
+  width: 1150px;
+  margin: 10px 0px 10px 16px;
+  border: 1px solid rgb(248, 247, 247);
+}
+.deals_heading {
+  height: 30px;
+  margin: 16px;
+  font-size: 22px;
+  line-height: 30px;
+  letter-spacing: -0.02px;
+}
+.deals_items {
+  padding-left: 16px;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.image_container {
+  padding-bottom: 12px;
+}
+.textdiv {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.deals_image {
+  height: 152px;
+}
+.deals__image_name {
+  height: 20px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.dealse_image_prices {
+  height: 20px;
+  font-size: 14px;
+  line-height: 20px;
+  font-family: inter_semi_bold, fallback-inter_semi_bold, Arial, sans-serif;
+  color: #030303;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.deals_right_button {
+  position: absolute;
+  right: 260px;
+  height: 80px;
+  width: 30px;
+  margin-top: 70px;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px 0 0 4px;
+}
+.airdops_image {
+  height: 355px;
+  padding: 0px 15px;
+}
